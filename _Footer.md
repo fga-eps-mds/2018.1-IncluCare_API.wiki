@@ -1,1 +1,1 @@
-footer
+IncluCare 2018.1
