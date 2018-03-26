@@ -7,7 +7,6 @@ Bem vindo à Wiki do Projeto IncluCare!
 |---|---|--- |
 |William Almeida|will.allmeida@gmai..com| willallmeida |
 | Nome |  E-mail  |   Github  |
-|---|---|--- |
 |Igor Veludo|velvet.guimaraes@gmai..com| IgorVeludo |
 ## Coaches  
 
