@@ -9,6 +9,7 @@ Bem vindo à Wiki do Projeto IncluCare!
 |Igor Veludo|velvet.guimaraes@gmail.com| IgorVeludo |
 |João Pedro Mota|jpmota.unb@gmail.com| jpmota2208 |
 |Marcelo Araújo|marc3lo046@gmail.com| marcelo046 |
+|Gabriel Alves|gabrielsoares.prog@gmail.com|gitgabiru
 ## Coaches  
 
 | Nome |  E-mail  |   Github  |
