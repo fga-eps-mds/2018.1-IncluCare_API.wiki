@@ -12,6 +12,7 @@ Bem vindo à Wiki do Projeto IncluCare!
 |Gabriel Alves|gabrielsoares.prog@gmail.com|gitgabiru
 |Mateus Assunção | mateus.but@gmail.com | tetasl
 |Igor Aragão |roginaldosemog@gmail.com| roginaldosemog |
+|Eduardo Vinícius | evc.unb@gmail.com | duducerqueira |
 
 ## Coaches  
 
