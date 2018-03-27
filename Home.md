@@ -11,6 +11,7 @@ Bem vindo à Wiki do Projeto IncluCare!
 |Marcelo Araújo|marc3lo046@gmail.com| marcelo046 |
 |Gabriel Alves|gabrielsoares.prog@gmail.com|gitgabiru
 |Mateus Assunção | mateus.but@gmail.com | tetasl
+|Igor Aragão |roginaldosemog@gmail.com| roginaldosemog |
 
 ## Coaches  
 
